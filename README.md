@@ -47,7 +47,7 @@ Feature Engineering:
 RFM: Measures customer value and churn risk.
 
 Behavioral: Calculates Online Shopping Ratio and Discount Sensitivity.
-
+    
 Budget Optimization: A custom algorithm that assigns weights to segments (e.g., "Whales" vs "Churn Risks") to distribute marketing funds for maximum ROI.
 
 📊 Dashboard Capabilities
